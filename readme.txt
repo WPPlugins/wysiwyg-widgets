@@ -1,12 +1,13 @@
 === Widget Content Blocks ===
-Contributors: DvanKooten
+Contributors: DvanKooten, Ibericode, hchouhan, lapzor
 Donate link: https://dannyvankooten.com/donate/
 Tags: widget,visual editor,image widget,visual,tinymce,fckeditor,widgets,rich text,wysiwyg,html
 Requires at least: 4.1
-Tested up to: 4.6.1
-Stable tag: 2.3.6
+Tested up to: 4.8.1
+Stable tag: 2.3.7
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Requires PHP: 5.2.14
 
 Edit widget content using the default WordPress visual editor and media uploading functionality. Create widgets like you would create posts or pages.
 
@@ -32,7 +33,7 @@ You can create or edit the widget blocks just like you would edit any post or pa
 - Dutch (nl_NL) - [Danny van Kooten](https://dannyvankooten.com/)
 - Spanish (es_ES) - [Maria Ramos - WebHostingHub](http://webhostinghub.com/)
 - Italian (it_IT) - [Tiziano D'Angelo - Studio D'Angelo](http://www.dangelos.it/)
-- Looking for more.. :)
+- German (de_DE) - [Christian Günther](http://atelier.tag-eins.de/)
 
 If you have created your own language pack, or have an update of an existing one, you can send [gettext PO and MO files](http://codex.wordpress.org/Translating_WordPress) to me so that I can bundle it into WYSIWYG Widgets. You can [download the latest PO file here](http://plugins.svn.wordpress.org/wysiwyg-widgets/trunk/languages/wysiwyg-widgets.po).
 
@@ -40,7 +41,7 @@ If you have created your own language pack, or have an update of an existing one
 
 - [WYSIWYG Widgets](https://dannyvankooten.com/wordpress-plugins/wysiwyg-widgets/)
 - Check out more [WordPress plugins](https://dannyvankooten.com/wordpress-plugins/) by the same author
-- Follow [@DannyvanKooten](https://twitter.com/dannyvankooten) on Twitter.
+
 
 == Installation ==
 
@@ -49,6 +50,7 @@ If you have created your own language pack, or have an update of an existing one
 1. Create a Widget Block by going to *Widget Blocks > Add New*
 1. Go to *Appearance > Widgets*, drag the WYSIWYG Widget to one of your widget areas and select which Widget Block to display.
 1. *(Optional)* Go to the front-end of your website and enjoy your beautiful widget.
+
 
 == Frequently Asked Questions ==
 
@@ -70,18 +72,23 @@ Yes.
 = Is this plugin free? =
 Yes, totally. Donations are appreciated though!
 
+
 == Screenshots ==
 
 1. Overview of created Widget Blocks
 2. Edit the content of a WYSIWYG Widget just like you are used to edit posts.
 3. Drag the WYSIWYG Widget to one of your widget areas and select the Widget Block to show.
 
+
 == Changelog ==
+
+= 2.3.7 - August 29, 2017 =
+
+Added German language file, thanks to [Christian Gunther](http://atelier.tag-eins.de/).
 
 = 2.3.6 - September 29, 2016 =
 
 Maintenance release. Mainly just removed some dead links from meta & getting rid of "not updated" notice. Happy widget blocking!
-
 
 = 2.3.5 - March 18, 2015 =
 
