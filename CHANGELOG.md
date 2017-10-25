@@ -1,5 +1,9 @@
 # Changelog
 
+= 2.3.8 - October 25, 2017 = 
+
+Misc. textual improvements.
+
 = 2.3.7 - August 29, 2017 =
 
 Added German language file, thanks to [Christian Gunther](http://atelier.tag-eins.de/).

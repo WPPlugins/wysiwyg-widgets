@@ -62,7 +62,8 @@ class WYSIWYG_Widgets_Admin {
 				<h4><?php _e('Other useful plugins', 'wysiwyg-widgets'); ?></h4>
 				<ul class="ul-square">
 					<li><a href="https://wordpress.org/plugins/mailchimp-for-wp/">MailChimp for Wordpress</a></li>
-					<li><a href="https://wordpress.org/plugins/boxzilla/">Boxzilla Pop-Ups</a></li>
+                    <li><a href="https://wordpress.org/plugins/html-forms/">HTML Forms</a></li>
+                    <li><a href="https://wordpress.org/plugins/boxzilla/">Boxzilla Pop-Ups</a></li>
 					<li><a href="https://wordpress.org/plugins/mailchimp-top-bar/">MailChimp Top Bar</a></li>
 					<li><a href="https://wordpress.org/plugins/recent-facebook-posts/">Recent Facebook Posts</a></li>
 				</ul>

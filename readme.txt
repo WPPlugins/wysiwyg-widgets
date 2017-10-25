@@ -3,8 +3,8 @@ Contributors: DvanKooten, Ibericode, hchouhan, lapzor
 Donate link: https://dannyvankooten.com/donate/
 Tags: widget,visual editor,image widget,visual,tinymce,fckeditor,widgets,rich text,wysiwyg,html
 Requires at least: 4.1
-Tested up to: 4.8.1
-Stable tag: 2.3.7
+Tested up to: 4.8.2
+Stable tag: 2.3.8
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Requires PHP: 5.2.14
@@ -69,10 +69,6 @@ Yes, all the default options that you are used to from the post editor are avail
 = Will this plugin help me create widgets with images and links =
 Yes.
 
-= Is this plugin free? =
-Yes, totally. Donations are appreciated though!
-
-
 == Screenshots ==
 
 1. Overview of created Widget Blocks
@@ -81,6 +77,10 @@ Yes, totally. Donations are appreciated though!
 
 
 == Changelog ==
+
+= 2.3.8 - October 25, 2017 = 
+
+Misc. textual improvements.
 
 = 2.3.7 - August 29, 2017 =
 
