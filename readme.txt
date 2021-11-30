@@ -3,8 +3,8 @@ Contributors: DvanKooten, Ibericode, hchouhan, lapzor
 Donate link: https://dannyvankooten.com/donate/
 Tags: widget,visual editor,image widget,visual,tinymce,fckeditor,widgets,rich text,wysiwyg,html
 Requires at least: 4.1
-Tested up to: 4.8.2
-Stable tag: 2.3.8
+Tested up to: 5.8
+Stable tag: 2.3.9
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Requires PHP: 5.2.14
@@ -40,7 +40,7 @@ If you have created your own language pack, or have an update of an existing one
 **More information**
 
 - [WYSIWYG Widgets](https://dannyvankooten.com/wordpress-plugins/wysiwyg-widgets/)
-- Check out more [WordPress plugins](https://dannyvankooten.com/wordpress-plugins/) by the same author
+- Other [WordPress plugins](https://dannyvankooten.com/wordpress-plugins/) by the same author
 
 
 == Installation ==
@@ -71,12 +71,17 @@ Yes.
 
 == Screenshots ==
 
-1. Overview of created Widget Blocks
+1. Use the widget in one of your widget areas to show a widget block.
 2. Edit the content of a WYSIWYG Widget just like you are used to edit posts.
-3. Drag the WYSIWYG Widget to one of your widget areas and select the Widget Block to show.
+3. Overview of created Widget Blocks.
+4. Widget Blocks in the admin menu.
 
 
 == Changelog ==
+
+= 2.3.9 - November 11, 2019 =
+
+Updated WordPress compatibility.
 
 = 2.3.8 - October 25, 2017 = 
 

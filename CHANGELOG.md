@@ -1,5 +1,9 @@
 # Changelog
 
+= 2.3.9 - November 11, 2019 =
+
+Updated WordPress compatibility.
+
 = 2.3.8 - October 25, 2017 = 
 
 Misc. textual improvements.

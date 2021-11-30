@@ -74,7 +74,7 @@ class WYSIWYG_Widgets_Widget extends WP_Widget {
 	 */
 	public function update( $new_instance, $old_instance ) {
 		$instance = array();
-		$instance['wysiwyg-widget-id'] = $new_instance['wysiwyg-widget-id'];
+		$instance['wysiwyg-widget-id'] = isset( $new_instance['wysiwyg-widget-id'] ) ? $new_instance['wysiwyg-widget-id'] : 0;
 		$instance['show_title'] = ( isset($new_instance['show_title'] ) && $new_instance['show_title'] == 1 ) ? 1 : 0;
 		return $instance;
 	}
@@ -94,8 +94,8 @@ class WYSIWYG_Widgets_Widget extends WP_Widget {
 			'numberposts' => -1
 		));
 
-		$show_title = ( isset( $instance['show_title'] ) ) ? $instance['show_title'] : 1;
-		$selected_widget_id = ( isset( $instance['wysiwyg-widget-id'] ) ) ? $instance['wysiwyg-widget-id'] : 0;
+		$show_title = isset( $instance['show_title'] ) ? $instance['show_title'] : 1;
+		$selected_widget_id = isset( $instance['wysiwyg-widget-id'] ) ? $instance['wysiwyg-widget-id'] : 0;
 		$title = ($selected_widget_id) ? get_the_title( $selected_widget_id ) : 'No widget block selected.';
 		?>
 

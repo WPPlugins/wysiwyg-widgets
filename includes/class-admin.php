@@ -51,7 +51,7 @@ class WYSIWYG_Widgets_Admin {
 			</div>
 
 			<div style="margin-top: 30px;">
-				<h4><?php _e( 'Rate this plugin', 'wysiwyg-widgets' ); ?></h4>
+				<h4><?php _e( 'Help promote this plugin', 'wysiwyg-widgets' ); ?></h4>
 				<ul class="ul-square">
 					<li><a href="https://wordpress.org/support/view/plugin-reviews/wysiwyg-widgets?rate=5#postform" target="_blank"><?php _e('Leave a &#9733;&#9733;&#9733;&#9733;&#9733; review on WordPress.org', 'wysiwyg-widgets'); ?></a></li>
             		<li><a href="https://wordpress.org/plugins/wysiwyg-widgets/#compatibility"><?php _e('Vote "works" on the WordPress.org plugin page', 'wysiwyg-widgets'); ?></a></li>
@@ -59,13 +59,13 @@ class WYSIWYG_Widgets_Admin {
 			</div>
 
 			<div style="margin-top: 30px;">
-				<h4><?php _e('Other useful plugins', 'wysiwyg-widgets'); ?></h4>
+				<h4><?php _e('Our other plugins', 'wysiwyg-widgets'); ?></h4>
 				<ul class="ul-square">
-					<li><a href="https://wordpress.org/plugins/mailchimp-for-wp/">MailChimp for Wordpress</a></li>
+					<li><a href="https://wordpress.org/plugins/mailchimp-for-wp/">Mailchimp for Wordpress</a></li>
+                    <li><a href="https://wordpress.org/plugins/koko-analytics/">Koko Analytics</a></li>
                     <li><a href="https://wordpress.org/plugins/html-forms/">HTML Forms</a></li>
                     <li><a href="https://wordpress.org/plugins/boxzilla/">Boxzilla Pop-Ups</a></li>
 					<li><a href="https://wordpress.org/plugins/mailchimp-top-bar/">MailChimp Top Bar</a></li>
-					<li><a href="https://wordpress.org/plugins/recent-facebook-posts/">Recent Facebook Posts</a></li>
 				</ul>
 			</div>
 
