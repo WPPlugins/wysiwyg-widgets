@@ -3,8 +3,8 @@ Contributors: DvanKooten, Ibericode, hchouhan, lapzor
 Donate link: https://dannyvankooten.com/donate/
 Tags: widget,visual editor,image widget,visual,tinymce,fckeditor,widgets,rich text,wysiwyg,html
 Requires at least: 4.1
-Tested up to: 5.8
-Stable tag: 2.3.9
+Tested up to: 6.4
+Stable tag: 2.3.10
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Requires PHP: 5.2.14
@@ -78,6 +78,10 @@ Yes.
 
 
 == Changelog ==
+
+= 2.3.10 - Feb 5, 2024 =
+
+Version bump just to get rid of the "unmaintained" warning.
 
 = 2.3.9 - November 11, 2019 =
 

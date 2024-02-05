@@ -1,5 +1,9 @@
 # Changelog
 
+= 2.3.10 - Feb 5, 2024 =
+
+Version bump just to get rid of the "unmaintained" warning.
+
 = 2.3.9 - November 11, 2019 =
 
 Updated WordPress compatibility.

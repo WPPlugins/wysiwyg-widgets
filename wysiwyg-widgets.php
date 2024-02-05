@@ -3,7 +3,7 @@
 Plugin Name: Widget Content Blocks
 Plugin URI: https://dannyvankooten.com/wordpress-plugins/wysiwyg-widgets/
 Description: Adds a WYSIWYG Widget with a rich text editor and media upload functions.
-Version: 2.3.9
+Version: 2.3.10
 Author: Danny van Kooten
 Author URI: http://dvk.co/
 Text Domain: wysiwyg-widgets
@@ -12,7 +12,7 @@ License: GPL v3 or later
 
 WYSIWYG Widgets plugin
 
-Copyright (C) 2013-2019, Danny van Kooten, hi@dannyvankooten.com
+Copyright (C) 2013-2024, Danny van Kooten, hi@dannyvankooten.com
 
 This program is free software: you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by
@@ -30,7 +30,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 if ( ! defined( 'ABSPATH' ) ) exit;
 
-define( 'WYWI_VERSION_NUMBER', "2.3.8" );
+define( 'WYWI_VERSION_NUMBER', "2.3.10" );
 define( 'WYWI_PLUGIN_DIR', dirname( __FILE__ ) .'/' );
 
 require_once WYWI_PLUGIN_DIR . 'includes/plugin.php';
